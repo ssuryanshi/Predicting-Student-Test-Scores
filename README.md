@@ -6,7 +6,7 @@ This repository contains the solution for the [Kaggle Playground Series Season 6
 **Current Leaderboard Score:** 8.73 (RMSE)
 **Rank:** ~2438 (Top 25%)
 
-## 🚀 Solution Overview
+## Solution Overview
 
 The final model uses a robust **CatBoost Regressor** with the following key techniques:
 
@@ -19,7 +19,7 @@ The final model uses a robust **CatBoost Regressor** with the following key tech
     *   Custom hyperparameter tuning (Depth=8, Learning Rate=0.02, Iterations=3000).
     *   5-Fold Cross-Validation for robust evaluation.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 ├── src/
@@ -31,7 +31,7 @@ The final model uses a robust **CatBoost Regressor** with the following key tech
 └── test.csv               # Test data (Download from Kaggle)
 ```
 
-## 🛠️ Setup & Usage
+## Setup & Usage
 
 1.  **Install Dependencies**
     ```bash
@@ -48,14 +48,14 @@ The final model uses a robust **CatBoost Regressor** with the following key tech
         *   Train a CatBoost model using 5-Fold Cross-Validation.
         *   Generate `submission.csv` with predictions.
 
-## 📊 Performance
+## Performance
 
 | Metric | Score | Note |
 | :--- | :--- | :--- |
 | **CV RMSE** | **8.765** | Average of 5 folds |
 | **LB RMSE** | **8.730** | Public Leaderboard (Rank ~2438) |
 
-## 📝 Key Insights
+## Key Insights
 
 *   **Categorical Features**: `course` and `study_method` are strong predictors when target-encoded.
 *   **Study Habits**: Interactions between `study_hours` and `class_attendance` (`study_efficiency`) provided significant signal.
